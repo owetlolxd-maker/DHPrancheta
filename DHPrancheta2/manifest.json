@@ -1,0 +1,13 @@
+{
+  "name": "Daggerheart Prancheta",
+  "version": "1.0.0",
+  "description": "Extensão para gerenciar pranchetas de cartas em Daggerheart.",
+  "author": "Seu Nome",
+  "manifest_version": 1,
+  "action": {
+    "title": "Abrir Prancheta",
+    "icon": "/icon.png",  // Ícone opcional (adicione uma imagem no repo)
+    "popover": "/prancheta.html"  // Caminho para o popup
+  },
+  "permissions": ["READ_USER_ROLE", "READ_ROOM_METADATA", "WRITE_ROOM_METADATA"]  // Permissões necessárias
+}
